@@ -43,37 +43,37 @@ python3 lunar_parser.py statement.pdf --csv -o transactions.csv
 ```json
 {
   "account": {
-    "company_name": "Company AB",
-    "account_number": "97103345831",
-    "iban": "SE07971000000971033458XX",
+    "company_name": "Exempel AB",
+    "account_number": "12345678901",
+    "iban": "SE0712345678901234567890",
     "swift": "LUNADK2B",
     "period_from": "2026-01-01",
-    "period_to": "2026-03-26",
-    "closing_balance": 267511.43
+    "period_to": "2026-01-31",
+    "closing_balance": 54200.0
   },
   "transactions": [
     {
-      "date": "2026-03-25",
-      "title": "746029210324",
-      "amount": 15260.5,
-      "balance": 267511.43,
+      "date": "2026-01-31",
+      "title": "Bankgiro inbetalning",
+      "amount": 8500.0,
+      "balance": 54200.0,
       "foreign_amount": null,
       "foreign_currency": null
     },
     {
-      "date": "2026-03-24",
-      "title": "OPENROUTER, INC",
-      "amount": -128.63,
-      "balance": 290198.93,
-      "foreign_amount": -13.56,
-      "foreign_currency": "USD"
+      "date": "2026-01-30",
+      "title": "AMAZON SE",
+      "amount": -349.0,
+      "balance": 45700.0,
+      "foreign_amount": null,
+      "foreign_currency": null
     }
   ],
   "summary": {
-    "total_transactions": 489,
-    "total_debits": -817753.93,
-    "total_credits": 1044337.33,
-    "unique_counterparties": 231
+    "total_transactions": 42,
+    "total_debits": -12450.75,
+    "total_credits": 28300.0,
+    "unique_counterparties": 18
   }
 }
 ```
